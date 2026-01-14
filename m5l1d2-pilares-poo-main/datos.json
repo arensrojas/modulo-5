@@ -1,0 +1,10 @@
+[
+  {
+    "nombre": "Conan",
+    "fuerza": 100
+  },
+  {
+    "nombre": "Voldemort",
+    "mana": 200
+  }
+]
